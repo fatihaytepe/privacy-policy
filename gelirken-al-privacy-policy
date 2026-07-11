@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GelirkenAl – Gizlilik Politikası</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      background: #f4f6f8;
+      color: #222;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    h1 { font-size: 30px; margin-bottom: 10px; }
+    h2 {
+      margin-top: 30px;
+      font-size: 20px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 6px;
+    }
+    p, li { font-size: 15px; }
+    ul { padding-left: 20px; }
+    .date { color: #777; margin-bottom: 25px; }
+    .highlight {
+      background: #eef3ff;
+      padding: 15px;
+      border-left: 4px solid #3b6cff;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    .footer { margin-top: 40px; font-size: 14px; color: #666; }
+    a { color: #3b6cff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Gizlilik Politikası</h1>
+    <p class="date">Son güncelleme: 11 Temmuz 2026</p>
+
+    <p>
+      Bu gizlilik politikası, <strong>GelirkenAl</strong> mobil uygulamasının
+      (“Uygulama”) kişisel verileri nasıl işlediğini açıklar. Uygulama,
+      Fatih Aytepe tarafından sunulmaktadır.
+    </p>
+
+    <div class="highlight">
+      <strong>Özet:</strong> Hesap ve hane verileriniz uygulamanın çalışması için
+      işlenir. Reklam veya izleme yapılmaz. Ürün fotoğrafları yalnızca
+      cihazınızda saklanır; buluta yüklenmez. Hesabınızı dilediğiniz zaman silebilirsiniz.
+    </div>
+
+    <h2>1. Toplanan / işlenen veriler</h2>
+    <p>Hizmeti sunmak için aşağıdaki veriler işlenebilir:</p>
+    <ul>
+      <li><strong>Hesap:</strong> e-posta adresi, görünen ad, kimlik doğrulama bilgileri</li>
+      <li><strong>Hane verileri:</strong> hane adı, davet kodu, üyelik ilişkileri</li>
+      <li><strong>Ürün ve stok:</strong> ürün adları, barkodlar, depolar, miktarlar, stok eşikleri, SKT partileri, alışveriş listesi, isteğe bağlı fiyat bilgileri</li>
+      <li><strong>Cihaz izinleri (isteğe bağlı kullanım):</strong> barkod okuma ve ürün fotoğrafı için kamera; galeriden fotoğraf seçimi</li>
+    </ul>
+
+    <p>Şunları <strong>toplamayız</strong>:</p>
+    <ul>
+      <li>Konum bilgisi</li>
+      <li>Rehber / mikrofon</li>
+      <li>Reklam kimliği veya analitik izleme profili</li>
+      <li>Ödeme kartı bilgileri (uygulamada uygulama içi satın alma yoktur)</li>
+    </ul>
+
+    <h2>2. Ürün fotoğrafları</h2>
+    <p>
+      Sizin eklediğiniz ürün fotoğrafları yalnızca bu cihazda (uygulama
+      belgeler klasöründe) saklanır. Bu fotoğraflar sunucuya / buluta yüklenmez.
+      Market veya açık veri kaynaklarından gelen ürün görselleri ise ilgili
+      kaynağın URL’si üzerinden gösterilebilir.
+    </p>
+
+    <h2>3. Kullanım amaçları</h2>
+    <p>Veriler yalnızca şu amaçlarla kullanılır:</p>
+    <ul>
+      <li>Hesap oluşturma ve oturum yönetimi</li>
+      <li>Ev stok ve alışveriş listesi takibi</li>
+      <li>Hane üyeleri arasında veri paylaşımı</li>
+      <li>Barkod / ürün arama yardımcıları</li>
+    </ul>
+    <p>Veriler reklam, satma veya üçüncü taraf pazarlama için kullanılmaz.</p>
+
+    <h2>4. Üçüncü taraf hizmetler</h2>
+    <ul>
+      <li><strong>Supabase:</strong> kimlik doğrulama ve uygulama verilerinin barındırılması</li>
+      <li><strong>Market Fiyatı (marketfiyati.org.tr):</strong> bilgilendirme amaçlı ürün / fiyat sorguları</li>
+      <li><strong>Open Food Facts:</strong> açık ürün veritabanı sorguları</li>
+      <li><strong>Apple:</strong> uygulama dağıtımı (App Store / TestFlight)</li>
+    </ul>
+    <p>
+      Üçüncü taraf fiyat ve ürün bilgileri bilgilendirme amaçlıdır; anlık mağaza
+      fiyatı yerine geçmez. Bu hizmetlerin kendi gizlilik politikaları da geçerlidir.
+    </p>
+
+    <h2>5. Saklama ve silme</h2>
+    <p>
+      Hesap ve hane verileriniz hesabınız aktifken saklanır.
+      Uygulama içinden <strong>Ayarlar → Hesabı sil</strong> ile hesabınızı ve
+      kişisel verilerinizi silebilirsiniz. Tek başınıza sahip olduğunuz hane
+      verileri de kaldırılır; paylaşımlı hanelerde diğer üyelerin verileri korunur.
+    </p>
+
+    <h2>6. Çocukların gizliliği</h2>
+    <p>
+      Uygulama 13 yaş altı çocuklara yönelik değildir. Bilerek 13 yaş altından
+      kişisel veri toplamayız.
+    </p>
+
+    <h2>7. Güvenlik</h2>
+    <p>
+      Veriler HTTPS üzerinden iletilir. Yine de hiçbir elektronik iletim veya
+      saklama yöntemi %100 güvenli değildir.
+    </p>
+
+    <h2>8. Değişiklikler</h2>
+    <p>
+      Bu politika güncellenebilir. Güncel sürüm bu sayfada yayınlanır; önemli
+      değişikliklerde uygulama içinde bilgilendirme yapılabilir.
+    </p>
+
+    <h2>9. İletişim</h2>
+    <p>
+      Gizlilik ile ilgili sorularınız için:
+      <a href="mailto:fatihaytepe@msn.com">fatihaytepe@msn.com</a>
+    </p>
+
+    <div class="footer">
+      © 2026 Fatih Aytepe – GelirkenAl. Tüm hakları saklıdır.
+    </div>
+  </div>
+</body>
+</html>
